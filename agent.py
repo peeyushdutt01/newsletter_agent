@@ -15,13 +15,14 @@ load_dotenv()
 
 TAVILY_API = os.getenv("TAVILY_API_KEY")
 OLLAMA_MODEL = os.getenv("OLLAMA_MODEL")
+MODEL_NAME = os.getenv("MODEL_NAME") 
 
 llm = ChatOllama(
-    model = OLLAMA_MODEL
+    model = MODEL_NAME
 )
 
 nw_agent = create_agent(
-    model="ollama:qwen3.5:2b",
+    model=OLLAMA_MODEL,
     tools=[web_search,save_md_as_pdf,plan_prompt_question,generate_newsletter],
     system_prompt="""you are a news letter making agent , you have to generate the output in the form of a pdf newsletter from the multiple contexts you get when you do the web_search 
     Return all responses in clean Markdown format.

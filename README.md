@@ -32,7 +32,8 @@ Create a `.env` file in the project root with at least:
 
 ```
 TAVILY_API_KEY=your_tavily_api_key_here
-OLLAMA_MODEL=ollama:qwen3.5:2b
+OLLAMA_MODEL=ollama:ollama_model_name
+MODEL_NAME=ollama_model_name
 ```
 
 Adjust `OLLAMA_MODEL` to the model string you use (or the remote model configuration).

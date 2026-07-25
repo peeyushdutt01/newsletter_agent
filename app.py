@@ -11,8 +11,8 @@ from agent import run_agent
 # ── Page config ───────────────────────────────────────────────────────────────
 
 st.set_page_config(
-    page_title="Newsletter Agent",
-    page_icon="🦁",
+    page_title="Draftify: Newsletter on your Fingertips",
+    page_icon="",
     layout="wide",
 )
 
@@ -142,7 +142,7 @@ div[data-testid="stTextInput"] input {
 st.markdown(
     """
 <div class="masthead">
-    <h1>The Newsletter Agent</h1>
+    <h1>Draftify</h1>
     <p class="tagline">Autonomous · Researched · Delivered</p>
 </div>
 """,
@@ -212,7 +212,7 @@ with right:
             st.stop()
 
         content = result.get("content", "")
-        st.success("✅ Newsletter generated!")
+        st.success("Newsletter generation success !")
 
         st.markdown("#### Newsletter Preview")
         with st.container():
@@ -221,7 +221,7 @@ with right:
             st.markdown("</div>", unsafe_allow_html=True)
 
         # Simulated email
-        with st.expander("📧 Simulated Email Send"):
+        with st.expander(" Simulated Email Send"):
             import re
 
             subject_match = re.search(r"\*\*Subject:\*\*\s*(.+)", content)

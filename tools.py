@@ -13,9 +13,10 @@ load_dotenv()
 
 TAVILY_API = os.getenv("TAVILY_API_KEY")
 OLLAMA_MODEL = os.getenv("OLLAMA_MODEL")
+MODEL_NAME = os.getenv("MODEL_NAME") 
 
 llm = ChatOllama(
-    model = OLLAMA_MODEL
+    model = MODEL_NAME
 )
 
 def web_search(question :str) -> list:
