@@ -1,4 +1,4 @@
-# Newsletter Agent
+# Draftify
 
 A small project that generates researched markdown newsletters and exports them to PDF.
 
